@@ -76,15 +76,13 @@ This project uses **Visual Basic for Applications (VBA)** to automate repetitive
 Sales-Dataset-Excel-Dashboard/
 │
 ├── Sales_Dataset.xlsx
-├── Sales Dataset Excel Dashboard.png
+├── Sales%20Dataset%20Excel%20Dashboard.png
 └── README.md
 ```
 
 ---
 
 ## 📷 Dashboard Preview
-
-> Replace the image path below if your filename is different.
 
 ```markdown
 ![Sales Dashboard](Sales%20Dataset%20Excel%20Dashboard.png)
